@@ -718,6 +718,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy
       objectReference: {fileID: 0}
+    - target: {fileID: 1296559177091885842, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4190606504491107376, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
+      propertyPath: m_AnimatePhysics
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4851574963508919563, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.86
+      objectReference: {fileID: 0}
     - target: {fileID: 8433902299056246206, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.6
