@@ -10,10 +10,13 @@ public class ElevatorMovement : MonoBehaviour
     private bool isMoving = false;
     private bool hasMoved = false;
 
+    public ElevatorDoor doorController;
+
     public void MoveUp()
     {
         if (!isMoving && !hasMoved)
         {
+            doorController.OpenDoors();
             StartCoroutine(MoveElevator());
         }
     }

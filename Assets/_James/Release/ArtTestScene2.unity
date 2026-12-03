@@ -358,6 +358,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1b7031273779296499da10a34872f041, type: 3}
+--- !u!4 &336334947 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5252792278867156933, guid: cab7daf61df210449822f55896953cd0, type: 3}
+  m_PrefabInstance: {fileID: 1018221331}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &361536253
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1166,6 +1171,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c5120dcb7b2668547b09f67bb53001c2, type: 3}
+--- !u!4 &914779563 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4509879314937197587, guid: cab7daf61df210449822f55896953cd0, type: 3}
+  m_PrefabInstance: {fileID: 1018221331}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &987009023
 GameObject:
   m_ObjectHideFlags: 0
@@ -1377,6 +1387,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6585808206323293322, guid: cab7daf61df210449822f55896953cd0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1018221342}
+    - targetCorrespondingSourceObject: {fileID: 6585808206323293322, guid: cab7daf61df210449822f55896953cd0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1018221343}
     - targetCorrespondingSourceObject: {fileID: 4298926179113040759, guid: cab7daf61df210449822f55896953cd0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1018221337}
@@ -1425,6 +1438,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ElevatorMovement
   moveHeight: 6.95
   moveSpeed: 1
+  doorController: {fileID: 1018221343}
 --- !u!54 &1018221336
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1494,6 +1508,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 6.8021736, y: 0.41219592, z: 6.7614555}
   m_Center: {x: -3.632574, y: 0.092163205, z: 2.485014}
+--- !u!114 &1018221343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018221333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb395ebd413db14479e1af5acdaf710e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ElevatorDoor
+  leftDoor: {fileID: 914779563}
+  rightDoor: {fileID: 336334947}
+  slideDistance: 3.8
+  openSpeed: 0.7
 --- !u!1001 &1090259541
 PrefabInstance:
   m_ObjectHideFlags: 0
