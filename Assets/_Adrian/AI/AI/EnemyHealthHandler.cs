@@ -15,6 +15,14 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     [SerializeField] private GameObject deathVFXPrefab;
     [SerializeField] private Transform smokeSpawnPoint;
 
+
+
+    //BloodZone / Objective System
+    [SerializeField] public GameObject bloodDropObject;
+    [SerializeField] public BloodZone bloodZone;
+    [SerializeField] public int bloodDropAmount = 1;
+
+
     private void Start()
     {
         currentHealth = maxHealth;
@@ -35,8 +43,22 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         }
     }
 
+    //BloodZone / Objective System
+    public void DropBlood()
+    {
+        if (bloodZone != null && bloodZone.IsEnemyInside(gameObject))
+        {
+            for (int i = 0; i < bloodDropAmount; i++)
+            {
+                Instantiate(bloodDropObject, transform.position, Quaternion.identity);
+            }
+        }
+    }
+
     private void Die()
     {
+        DropBlood();
+
         animator.SetBool("Death", true);
         agent.enabled = false;
         collider.enabled = false;
