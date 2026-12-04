@@ -1,6 +1,7 @@
 using UnityEngine;
 using Unity.Behavior;
 using System.Collections;
+using UnityEngine.AI;
 
 public class EnemyHealthHandler : MonoBehaviour, IDamageable
 {
@@ -11,11 +12,11 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     [SerializeField] private bool isDead = false;
     [SerializeField] private bool isHit = false;
     [SerializeField] private BehaviorGraphAgent agent;
+    [SerializeField] private NavMeshAgent navMeshAgent;
     [SerializeField] private Collider collider;
     [SerializeField] private GameObject deathVFXPrefab;
     [SerializeField] private Transform smokeSpawnPoint;
-
-
+    [SerializeField] private DamageFlash damageFlash;
 
     //BloodZone / Objective System
     [SerializeField] public GameObject bloodDropObject;
@@ -26,13 +27,14 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     private void Start()
     {
         currentHealth = maxHealth;
-        agent = GetComponent<BehaviorGraphAgent>();
-        collider = GetComponent<Collider>();
     }
 
     public void TakeDamage(int damage)
     {
+
         currentHealth -= damage;
+        damageFlash.FlashRed();
+
         if (currentHealth <= 0 && !isDead)
         {
             Die();
@@ -50,19 +52,19 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         {
             for (int i = 0; i < bloodDropAmount; i++)
             {
-                Instantiate(bloodDropObject, transform.position, Quaternion.identity);
+                Instantiate(bloodDropObject, transform.position, Quaternion.Euler(0,0,0));
             }
         }
     }
 
     private void Die()
     {
-        DropBlood();
-
+        isDead = true;
         animator.SetBool("Death", true);
         agent.enabled = false;
+        navMeshAgent.enabled = false;
         collider.enabled = false;
-        isDead = true;
+        //DropBlood();
         StartCoroutine(DeathCoroutine());
     }
 

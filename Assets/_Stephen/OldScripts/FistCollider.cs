@@ -12,7 +12,7 @@ public class FistCollider : MonoBehaviour
         {
             Debug.Log("Hit Enemy");
             punchSound.Play();
-            other.GetComponent<enemyAI>().TakeDamage(damage);
+            other.GetComponent<EnemyHealthHandler>().TakeDamage(damage);
         }
 
         if (other.CompareTag("Explosive"))

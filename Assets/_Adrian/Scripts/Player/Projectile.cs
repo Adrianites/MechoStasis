@@ -51,15 +51,16 @@ public class Projectile : MonoBehaviour
         if (hasHit)
             return;
         
-        hasHit = true;
         if (other.CompareTag("Enemy"))
         {
             other.GetComponent<EnemyHealthHandler>().TakeDamage(damage);
+            hasHit = true;
         }
 
         if (other.CompareTag("Explosive"))
         {
             other.GetComponent<Explosive>().TakeDamage(damage);
+            hasHit = true;
         }
     }
 }
