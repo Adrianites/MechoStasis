@@ -47,4 +47,13 @@ public class GameManager : MonoBehaviour
             mechController.isInvincible = true;
         }
     }
+
+    public void BloodZoneObjective()
+    {
+        /*bloodDropAmount++;
+        if (bloodDropAmount >= 5)
+        {
+            Debug.Log(BloodObjectiveCompleted);
+        }*/
+    }
 }

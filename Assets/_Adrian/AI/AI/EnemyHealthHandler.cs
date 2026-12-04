@@ -52,7 +52,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         {
             for (int i = 0; i < bloodDropAmount; i++)
             {
-                Instantiate(bloodDropObject, transform.position, Quaternion.Euler(0,0,0));
+                Instantiate(bloodDropObject, transform.position,  Quaternion.Euler(90, 0, 0));
             }
         }
     }
@@ -64,7 +64,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         agent.enabled = false;
         navMeshAgent.enabled = false;
         collider.enabled = false;
-        //DropBlood();
+        DropBlood();
         StartCoroutine(DeathCoroutine());
     }
 
