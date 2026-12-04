@@ -31,7 +31,7 @@ public class ObjectPool : MonoBehaviour
             projectile.SetPool(this);
         }
 
-        enemyAI enemy = obj.GetComponent<enemyAI>();
+        EnemyHealthHandler enemy = obj.GetComponent<EnemyHealthHandler>();
         if (enemy != null)
         {
             enemy.SetPool(this);

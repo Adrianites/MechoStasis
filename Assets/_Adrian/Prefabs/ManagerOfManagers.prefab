@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8340038269057481297}
   - component: {fileID: 4042807805408894589}
   - component: {fileID: 7446384233995022821}
+  - component: {fileID: 6041454269369968629}
   m_Layer: 0
   m_Name: ManagerOfManagers
   m_TagString: Untagged
@@ -61,3 +62,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIMananger
   pauseMenu: {fileID: 0}
   playerInputHandler: {fileID: 0}
+--- !u!114 &6041454269369968629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1431155535251052832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e32506d66fb3ef4fbd4cd05dd5051b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
+  enemyPrefab: {fileID: 874429346245317079, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
+  enemyPool: {fileID: 0}

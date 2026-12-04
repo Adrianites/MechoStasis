@@ -39,7 +39,7 @@ public class Explosive : MonoBehaviour, IDamageable
             {
                 if (nearbyObject.CompareTag("Enemy"))
                 {
-                    nearbyObject.GetComponent<enemyAI>().TakeDamage(damage);
+                    nearbyObject.GetComponent<EnemyHealthHandler>().TakeDamage(damage);
                 }
 
                 if (nearbyObject.CompareTag("Player"))

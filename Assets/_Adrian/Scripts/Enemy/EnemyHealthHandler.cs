@@ -23,7 +23,13 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     [SerializeField] public BloodZone bloodZone;
     [SerializeField] public int bloodDropAmount = 1;
 
+    public ObjectPool objectPool;
 
+
+    private void Awake()
+    {
+        objectPool = Object.FindFirstObjectByType<ObjectPool>();
+    }
     private void Start()
     {
         currentHealth = maxHealth;
@@ -31,7 +37,6 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
 
     public void TakeDamage(int damage)
     {
-
         currentHealth -= damage;
         damageFlash.FlashRed();
 
@@ -52,7 +57,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         {
             for (int i = 0; i < bloodDropAmount; i++)
             {
-                Instantiate(bloodDropObject, transform.position,  Quaternion.Euler(90, 0, 0));
+                Instantiate(bloodDropObject, transform.position, Quaternion.Euler(0,0,0));
             }
         }
     }
@@ -64,8 +69,13 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         agent.enabled = false;
         navMeshAgent.enabled = false;
         collider.enabled = false;
-        DropBlood();
+        //DropBlood();
         StartCoroutine(DeathCoroutine());
+    }
+
+    public void SetPool(ObjectPool pool)
+    {
+        objectPool = pool;
     }
 
     public void DeathVFX()
@@ -75,7 +85,14 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
 
     public void Despawn()
     {
-        Destroy(gameObject);
+        if (objectPool != null)
+        {
+            objectPool.ReturnObject(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
     }
 
     private IEnumerator Hit()
@@ -102,6 +119,24 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     private IEnumerator DeathCoroutine()
     {
         yield return new WaitForSeconds(10f);
-        Destroy(gameObject);
+        if (objectPool != null)
+        {
+            objectPool.ReturnObject(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
+    public void OnEnable()
+    {
+        currentHealth = maxHealth;
+        isDead = false;
+        isHit = false;
+        animator.SetBool("Death", false);
+        agent.enabled = true;
+        navMeshAgent.enabled = true;
+        collider.enabled = true;
     }
 }
