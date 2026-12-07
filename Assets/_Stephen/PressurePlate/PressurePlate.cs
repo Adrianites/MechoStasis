@@ -1,0 +1,59 @@
+
+using UnityEngine;
+
+public class PressurePlate : MonoBehaviour
+{
+    [SerializeField] private Collider rocketCollider;
+    [SerializeField] private Animator animator;
+    [SerializeField] private GameObject rocketVFXPrefab;
+    [SerializeField] private GameObject activationEffect;
+
+    public bool isActivated;
+
+    private void Start()
+    {
+        rocketCollider.enabled = false;
+        rocketVFXPrefab.SetActive(false);
+        activationEffect.SetActive(false);
+    }
+
+    private void OnCollisionEnter(Collision other)
+    {
+        if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
+        {
+            ActivatePlate();
+        }
+    }
+
+    private void OnCollisionExit(Collision other)
+    {
+        if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
+        {
+            DeactivatePlate();
+        }
+    }
+
+    private void ActivatePlate()
+    {
+        isActivated = true;
+
+        animator.SetBool(AnimStrings.Pressed, true);
+        rocketCollider.enabled = true;
+        rocketVFXPrefab.SetActive(true);
+        activationEffect.SetActive(true);
+
+        Debug.Log("Pressure plate activated!");
+    }
+
+    private void DeactivatePlate()
+    {
+        isActivated = false;
+
+        animator.SetBool(AnimStrings.Pressed, false);
+        rocketCollider.enabled = false;
+        rocketVFXPrefab.SetActive(false);
+        activationEffect.SetActive(false);
+
+        Debug.Log("Pressure plate deactivated!");
+    }
+}

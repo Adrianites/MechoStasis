@@ -69,7 +69,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
         agent.enabled = false;
         navMeshAgent.enabled = false;
         collider.enabled = false;
-        //DropBlood();
+        DropBlood();
         StartCoroutine(DeathCoroutine());
     }
 

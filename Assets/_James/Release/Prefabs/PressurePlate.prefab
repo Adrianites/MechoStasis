@@ -52,6 +52,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8418885108249170206, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      propertyPath: m_Name
+      value: TopPlate
+      objectReference: {fileID: 0}
+    - target: {fileID: -6945173940173259118, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      propertyPath: m_Name
+      value: TopPlate1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6566128508298638798, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      propertyPath: m_Name
+      value: TopPlate2
+      objectReference: {fileID: 0}
     - target: {fileID: -5356851591944627395, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -67,6 +79,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       propertyPath: m_Name
       value: PressurePlate
+      objectReference: {fileID: 0}
+    - target: {fileID: 4333702947268403589, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      propertyPath: m_Name
+      value: BottomPlate1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4852271838163675352, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      propertyPath: m_Name
+      value: BottomPlate2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

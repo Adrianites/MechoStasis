@@ -14,7 +14,7 @@ public class BloodZone : MonoBehaviour
             Debug.Log("Enemy entered BloodZone: " + other.gameObject.name);
         }
     }
-
+    
     private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Enemy"))
@@ -29,3 +29,4 @@ public class BloodZone : MonoBehaviour
         return enemiesInside.Contains(enemy);
     }
 }
+
