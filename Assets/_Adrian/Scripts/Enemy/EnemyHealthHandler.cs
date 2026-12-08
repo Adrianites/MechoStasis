@@ -20,7 +20,6 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
 
     //BloodZone / Objective System
     [SerializeField] public GameObject bloodDropObject;
-    [SerializeField] public BloodZone bloodZone;
     [SerializeField] public int bloodDropAmount = 1;
 
     public ObjectPool objectPool;
@@ -53,7 +52,9 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     //BloodZone / Objective System
     public void DropBlood()
     {
-        if (bloodZone != null && bloodZone.IsEnemyInside(gameObject))
+        bool killedInsideZone = BloodZone.RegisterKill(gameObject);
+
+        if (killedInsideZone && bloodDropObject != null)
         {
             for (int i = 0; i < bloodDropAmount; i++)
             {

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6986476392781192384}
   - component: {fileID: 8732790896450974518}
   m_Layer: 0
-  m_Name: ObjectiveArea
+  m_Name: BloodZone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
