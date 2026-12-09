@@ -64,7 +64,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
 
             for (int i = 0; i < bloodDropAmount; i++)
             {
-                Instantiate(bloodDropObject, spawnPosition, Quaternion.identity);
+                Instantiate(bloodDropObject, spawnPosition - Vector3.up * 0.5f, bloodDropObject.transform.rotation * Quaternion.Euler(0,0,Random.Range(0f, 360f)));
             }
         }
     }
