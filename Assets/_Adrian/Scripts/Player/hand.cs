@@ -69,6 +69,13 @@ public class hand : MonoBehaviour
     {
         if (!held) return;
         Vector3 target = cam.transform.position + cam.transform.forward * holdDistance;
-        held.linearVelocity = (target - held.position) * springForce;
+        if(held.gameObject.layer == LayerMask.NameToLayer("Pickup"))
+        {
+            held.linearVelocity = (target - held.position) * springForce;
+        }
+        else
+        {
+            held = null;
+        }
     }
 }

@@ -21,6 +21,9 @@ public class PressurePlate : MonoBehaviour
         if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
         {
             ActivatePlate();
+            other.gameObject.GetComponent<Rigidbody>().isKinematic = true;
+            other.gameObject.layer = LayerMask.NameToLayer("Default");
+            
         }
     }
 
