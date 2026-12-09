@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class PressurePlate : MonoBehaviour
 {
@@ -6,6 +7,7 @@ public class PressurePlate : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private GameObject rocketVFXPrefab;
     [SerializeField] private GameObject activationEffect;
+    public float disablePickupDelay = 1f;
 
     public bool isActivated;
 
@@ -21,9 +23,7 @@ public class PressurePlate : MonoBehaviour
         if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
         {
             ActivatePlate();
-            other.gameObject.GetComponent<Rigidbody>().isKinematic = true;
-            other.gameObject.layer = LayerMask.NameToLayer("Default");
-            
+            StartCoroutine(DisablePickup(other, disablePickupDelay));
         }
     }
 
@@ -57,5 +57,12 @@ public class PressurePlate : MonoBehaviour
         activationEffect.SetActive(false);
 
         Debug.Log("Pressure plate deactivated!");
+    }
+
+    public IEnumerator DisablePickup(Collider other, float duration)
+    {
+        other.gameObject.GetComponent<Rigidbody>().isKinematic = true;
+        other.gameObject.layer  = LayerMask.NameToLayer("Default");
+        yield return new WaitForSeconds(duration);
     }
 }
