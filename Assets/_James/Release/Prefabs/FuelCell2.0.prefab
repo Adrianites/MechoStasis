@@ -102,15 +102,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 7e98bf069f96eda4b8d263034e39cb1d, type: 2}
     - target: {fileID: -2371535216920037204, guid: ed7ab7af906ddaa48959abbe394d59da, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.3347532
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -2371535216920037204, guid: ed7ab7af906ddaa48959abbe394d59da, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0273285
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -2371535216920037204, guid: ed7ab7af906ddaa48959abbe394d59da, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.2638723
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 773107019090594257, guid: ed7ab7af906ddaa48959abbe394d59da, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
