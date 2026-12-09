@@ -56,9 +56,15 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
 
         if (killedInsideZone && bloodDropObject != null)
         {
+            Vector3 spawnPosition = transform.position;
+            if (Physics.Raycast(transform.position + Vector3.up, Vector3.down, out RaycastHit hit, 5f))
+            {
+                spawnPosition = hit.point;
+            }
+
             for (int i = 0; i < bloodDropAmount; i++)
             {
-                Instantiate(bloodDropObject, transform.position, Quaternion.Euler(0,0,0));
+                Instantiate(bloodDropObject, spawnPosition, Quaternion.identity);
             }
         }
     }

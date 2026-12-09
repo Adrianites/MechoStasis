@@ -124,7 +124,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &8433902299056246206
 Transform:
   m_ObjectHideFlags: 0
@@ -279,11 +279,10 @@ MonoBehaviour:
   agent: {fileID: 1296559177091885842}
   navMeshAgent: {fileID: 8469822315876310391}
   collider: {fileID: 2042790566567582255}
-  deathVFXPrefab: {fileID: 0}
+  deathVFXPrefab: {fileID: 90618664603082012, guid: 1527761ac81066d4d9c5e5d16e395927, type: 3}
   smokeSpawnPoint: {fileID: 0}
   damageFlash: {fileID: 261358734915965066}
-  bloodDropObject: {fileID: 0}
-  bloodZone: {fileID: 0}
+  bloodDropObject: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
   bloodDropAmount: 1
   objectPool: {fileID: 0}
 --- !u!114 &261358734915965066
