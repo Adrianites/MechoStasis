@@ -270,7 +270,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 022de48822265b142adf2c20fd2256fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthHandler
-  maxHealth: 10
+  maxHealth: 3
   currentHealth: 0
   animator: {fileID: 4190606504491107376}
   damageAudioSource: {fileID: 7166490999430764294}
@@ -297,6 +297,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6804a1542d0e3674885151848bb878aa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageFlash
+  baseColor: {r: 1, g: 0, b: 0, a: 1}
+  shade1: {r: 0.8238993, g: 0.012954309, b: 0.012954309, a: 1}
+  shade2: {r: 0.654088, g: 0, b: 0, a: 1}
 --- !u!136 &2042790566567582255
 CapsuleCollider:
   m_ObjectHideFlags: 0

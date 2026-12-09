@@ -665,6 +665,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4756650070220462853, guid: 5ccb0481d699cbe48ae25bb6f0ac757e, type: 3}
+      propertyPath: disablePickupDelay
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8431799297999641662, guid: 5ccb0481d699cbe48ae25bb6f0ac757e, type: 3}
       propertyPath: m_Name
       value: PressurePlate
@@ -2049,7 +2053,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -14.189001
+      value: -127.70899
       objectReference: {fileID: 0}
     - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_LocalPosition.z

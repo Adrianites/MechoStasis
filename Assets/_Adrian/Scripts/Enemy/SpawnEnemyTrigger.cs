@@ -8,6 +8,8 @@ public class SpawnEnemyTrigger : MonoBehaviour
     public int enemyCount = 10;
     public float spawnDelay = 1f;
     public Transform[] spawnPoints;
+    public bool infiniteSpawnTillConditionMet = false;
+    private bool spawnConditionMet = false;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -15,8 +17,30 @@ public class SpawnEnemyTrigger : MonoBehaviour
         {
             if (spawnPoints == null || spawnPoints.Length == 0)
                 return;
-
-            OnSpawnWave?.Invoke(enemyCount, spawnDelay, spawnPoints);
+            if (infiniteSpawnTillConditionMet)
+            {
+                // Start spawning enemies infinitely until the condition is met
+            }
+            else
+            {
+                OnSpawnWave?.Invoke(enemyCount, spawnDelay, spawnPoints);
+            }
+            
         }
+    }
+
+    public void SetKillObjectiveConditionMet(bool conditionMet)
+    {
+        spawnConditionMet = conditionMet;
+    }
+
+    private void OnEnable()
+    {
+        BloodZone.killObjectiveMet += SetKillObjectiveConditionMet;
+    }
+
+    private void OnDisable()
+    {
+        BloodZone.killObjectiveMet -= SetKillObjectiveConditionMet;
     }
 }
