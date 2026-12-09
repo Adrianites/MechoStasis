@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class UserInputManager : MonoBehaviour
@@ -115,6 +115,7 @@ public class UserInputManager : MonoBehaviour
         playerInput.FindActionMap(actionMapName).Disable();
     }
 
+
     
 
 
@@ -122,3 +123,4 @@ public class UserInputManager : MonoBehaviour
 
 
 }
+*/
