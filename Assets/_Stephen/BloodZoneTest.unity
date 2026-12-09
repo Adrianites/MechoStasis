@@ -259,7 +259,7 @@ PrefabInstance:
     - target: {fileID: 1859437275618920115, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: bloodDropObject
       value: 
-      objectReference: {fileID: 90618664603082012, guid: a75f282587f76894bb728328505e958e, type: 3}
+      objectReference: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
     - target: {fileID: 2042790566567582255, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_IsTrigger
       value: 0
@@ -515,7 +515,7 @@ PrefabInstance:
     - target: {fileID: 1859437275618920115, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: bloodDropObject
       value: 
-      objectReference: {fileID: 90618664603082012, guid: a75f282587f76894bb728328505e958e, type: 3}
+      objectReference: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
     - target: {fileID: 2042790566567582255, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_IsTrigger
       value: 0
@@ -1152,7 +1152,7 @@ PrefabInstance:
     - target: {fileID: 1859437275618920115, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: bloodDropObject
       value: 
-      objectReference: {fileID: 90618664603082012, guid: a75f282587f76894bb728328505e958e, type: 3}
+      objectReference: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
     - target: {fileID: 2042790566567582255, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_IsTrigger
       value: 0
@@ -1351,7 +1351,7 @@ PrefabInstance:
     - target: {fileID: 1859437275618920115, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: bloodDropObject
       value: 
-      objectReference: {fileID: 90618664603082012, guid: a75f282587f76894bb728328505e958e, type: 3}
+      objectReference: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
     - target: {fileID: 2042790566567582255, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_IsTrigger
       value: 0
@@ -2151,7 +2151,7 @@ PrefabInstance:
     - target: {fileID: 1859437275618920115, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: bloodDropObject
       value: 
-      objectReference: {fileID: 90618664603082012, guid: a75f282587f76894bb728328505e958e, type: 3}
+      objectReference: {fileID: 4070982407021942162, guid: 9962d3189833dee4191dd383b549c674, type: 3}
     - target: {fileID: 2042790566567582255, guid: a93b47623917665428bccb98f84ee3a0, type: 3}
       propertyPath: m_IsTrigger
       value: 0
