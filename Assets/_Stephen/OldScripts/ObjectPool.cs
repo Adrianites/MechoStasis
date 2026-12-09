@@ -22,7 +22,7 @@ public class ObjectPool : MonoBehaviour
                 return null;
             }
 
-            obj = Instantiate(prefab);
+            obj = Instantiate(prefab, position, rotation, parent);
         }
 
         Projectile projectile = obj.GetComponent<Projectile>();

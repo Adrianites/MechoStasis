@@ -8,6 +8,12 @@ public class DamageFlash : MonoBehaviour
     private MaterialPropertyBlock block;
     private Coroutine flashRoutine;
 
+    public Color baseColor = Color.red;
+    public Color shade1 = Color.red;
+    public Color shade2 = Color.red;
+
+    public float flashDuration = 0.15f;
+
     private static readonly int BaseColor =
         Shader.PropertyToID("_BaseColor");
 
@@ -58,14 +64,14 @@ public class DamageFlash : MonoBehaviour
         {
             rend.GetPropertyBlock(block);
 
-            block.SetColor(BaseColor, Color.red);
-            block.SetColor(Shade1, Color.red);
-            block.SetColor(Shade2, Color.red);
+            block.SetColor(BaseColor, baseColor);
+            block.SetColor(Shade1, shade1);
+            block.SetColor(Shade2, shade2);
 
             rend.SetPropertyBlock(block);
         }
 
-        yield return new WaitForSeconds(0.15f);
+        yield return new WaitForSeconds(flashDuration);
 
         for (int i = 0; i < renderers.Length; i++)
         {

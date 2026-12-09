@@ -8,6 +8,8 @@ public class GameManager : MonoBehaviour
     public GameObject winCanvas;
     public MechController mechController;
 
+
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -48,12 +50,12 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public void BloodZoneObjective()
+    /*public void BloodZoneObjective()
     {
-        /*bloodDropAmount++;
+        bloodDropAmount++;
         if (bloodDropAmount >= 5)
         {
             Debug.Log(BloodObjectiveCompleted);
-        }*/
-    }
+        }
+    }*/
 }

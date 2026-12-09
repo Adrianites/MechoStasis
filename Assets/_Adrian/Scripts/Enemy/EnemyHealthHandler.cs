@@ -13,7 +13,7 @@ public class EnemyHealthHandler : MonoBehaviour, IDamageable
     [SerializeField] private bool isHit = false;
     [SerializeField] private BehaviorGraphAgent agent;
     [SerializeField] private NavMeshAgent navMeshAgent;
-    [SerializeField] private Collider collider;
+    [SerializeField] private new Collider collider;
     [SerializeField] private GameObject deathVFXPrefab;
     [SerializeField] private Transform smokeSpawnPoint;
     [SerializeField] private DamageFlash damageFlash;

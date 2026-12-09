@@ -927,54 +927,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MechPlayer
       objectReference: {fileID: 0}
-    - target: {fileID: 3268716408907487847, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.86125994
-      objectReference: {fileID: 0}
-    - target: {fileID: 3268716408907487847, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.8120003
-      objectReference: {fileID: 0}
-    - target: {fileID: 3268716408907487847, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -5.249999
-      objectReference: {fileID: 0}
-    - target: {fileID: 3268716408907487847, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3268716408907487847, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -35.319214
-      objectReference: {fileID: 0}
-    - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -14.189001
-      objectReference: {fileID: 0}
-    - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.3901253
-      objectReference: {fileID: 0}
-    - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7200842
-      objectReference: {fileID: 0}
-    - target: {fileID: 4183034670372895769, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.69388676
-      objectReference: {fileID: 0}
-    - target: {fileID: 4209285882571790996, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5402745157619568311, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6300095848084606866, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -990,10 +942,6 @@ PrefabInstance:
     - target: {fileID: 6942197147594048567, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8308132062409580075, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8749394922819841151, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1181,13 +1129,21 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+      propertyPath: enemyCount
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+      propertyPath: infiniteUntilObjective
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: 'spawnPoints.Array.data[1]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 605951160287850820}
     - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: 'spawnPoints.Array.data[2]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 605951160287850819}
     - target: {fileID: 7260115182011330913, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: m_Name
       value: SpawnTrigger
@@ -1197,6 +1153,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+--- !u!4 &605951160287850819 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7666092299551238846, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+  m_PrefabInstance: {fileID: 605951160287850818}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &605951160287850820 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7328247091618535879, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+  m_PrefabInstance: {fileID: 605951160287850818}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2132001175543010580
 PrefabInstance:
   m_ObjectHideFlags: 0

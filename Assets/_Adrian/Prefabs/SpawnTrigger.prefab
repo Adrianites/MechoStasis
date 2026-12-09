@@ -118,6 +118,8 @@ MonoBehaviour:
   - {fileID: 8763238012422684328}
   - {fileID: 0}
   - {fileID: 0}
+  oneTimeSpawn: 1
+  maxEnemiesToSpawn: 10
 --- !u!65 &8981731865546408994
 BoxCollider:
   m_ObjectHideFlags: 0
