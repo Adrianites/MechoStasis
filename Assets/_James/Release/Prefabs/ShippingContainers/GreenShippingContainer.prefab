@@ -13,6 +13,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 452de9f26941ec3429a6f6f42ccda826, type: 2}
     - target: {fileID: -8679921383154817045, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 112.91465
       objectReference: {fileID: 0}
@@ -78,7 +90,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 8e97e6d493af52d4f97db4c2f479de8a, type: 2}
     - target: {fileID: 919132149155446097, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
       propertyPath: m_Name
-      value: Shipping Container1.4
+      value: GreenShippingContainer
       objectReference: {fileID: 0}
     - target: {fileID: 945514519606626375, guid: 11da08df7c035724eac032ceac8efba3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
