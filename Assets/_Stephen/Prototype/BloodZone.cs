@@ -16,7 +16,6 @@ public class BloodZone : MonoBehaviour
     private static List<BloodZone> allBloodZones = new List<BloodZone>();
 
     private HashSet<GameObject> enemiesInside = new HashSet<GameObject>();
-    private HashSet<GameObject> registeredKills = new HashSet<GameObject>();
 
     private bool objectiveCompleted = false;
 
@@ -34,7 +33,6 @@ public class BloodZone : MonoBehaviour
     {
         allBloodZones.Remove(this);
         enemiesInside.Clear();
-        registeredKills.Clear();
     }
 
     private void OnTriggerEnter(Collider other)
@@ -79,9 +77,7 @@ public class BloodZone : MonoBehaviour
             if (!zone.IsEnemyInside(enemy))
                 continue;
 
-            if (!zone.registeredKills.Add(enemy))
-                return false;
-
+            zone.enemiesInside.Remove(enemy);
             zone.currentKills++;
 
             if (zone.currentKills >= zone.requiredKills)

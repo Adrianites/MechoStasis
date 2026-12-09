@@ -1,91 +1,69 @@
-
 using UnityEngine;
 using System.Collections;
 
 public class DamageFlash : MonoBehaviour
 {
+    public Color baseColor = Color.red;
+    public Color shade1 = Color.red;
+    public Color shade2 = Color.red;
+    public float flashDuration = 0.15f;
+
+    private static readonly int BaseColor = Shader.PropertyToID("_BaseColor");
+    private static readonly int Shade1 = Shader.PropertyToID("_1st_ShadeColor");
+    private static readonly int Shade2 = Shader.PropertyToID("_2nd_ShadeColor");
+
     private Renderer[] renderers;
     private MaterialPropertyBlock block;
     private Coroutine flashRoutine;
 
-    public Color baseColor = Color.red;
-    public Color shade1 = Color.red;
-    public Color shade2 = Color.red;
-
-    public float flashDuration = 0.15f;
-
-    private static readonly int BaseColor =
-        Shader.PropertyToID("_BaseColor");
-
-    private static readonly int Shade1 =
-        Shader.PropertyToID("_1st_ShadeColor");
-
-    private static readonly int Shade2 =
-        Shader.PropertyToID("_2nd_ShadeColor");
-
-    private Color[][] originalColors;
-
-    void Awake()
+    private void Awake()
     {
         renderers = GetComponentsInChildren<Renderer>(true);
         block = new MaterialPropertyBlock();
+    }
 
-
-        originalColors = new Color[renderers.Length][];
-
-        for (int i = 0; i < renderers.Length; i++)
-        {
-            originalColors[i] = new Color[3];
-
-            Material mat = renderers[i].sharedMaterial;
-
-            if (mat.HasProperty(BaseColor))
-                originalColors[i][0] = mat.GetColor(BaseColor);
-
-            if (mat.HasProperty(Shade1))
-                originalColors[i][1] = mat.GetColor(Shade1);
-
-            if (mat.HasProperty(Shade2))
-                originalColors[i][2] = mat.GetColor(Shade2);
-        }
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        flashRoutine = null;
+        ResetColors();
     }
 
     public void FlashRed()
     {
+        if (!isActiveAndEnabled)
+            return;
+
         if (flashRoutine != null)
             StopCoroutine(flashRoutine);
 
         flashRoutine = StartCoroutine(Flash());
     }
 
-    IEnumerator Flash()
+    private IEnumerator Flash()
     {
-        foreach (Renderer rend in renderers)
-        {
-            rend.GetPropertyBlock(block);
-
-            block.SetColor(BaseColor, baseColor);
-            block.SetColor(Shade1, shade1);
-            block.SetColor(Shade2, shade2);
-
-            rend.SetPropertyBlock(block);
-        }
-
+        ApplyFlashColors();
         yield return new WaitForSeconds(flashDuration);
-
-        for (int i = 0; i < renderers.Length; i++)
-        {
-            Renderer rend = renderers[i];
-
-            rend.GetPropertyBlock(block);
-
-            block.SetColor(BaseColor, originalColors[i][0]);
-            block.SetColor(Shade1, originalColors[i][1]);
-            block.SetColor(Shade2, originalColors[i][2]);
-
-            rend.SetPropertyBlock(block);
-        }
-
+        ResetColors();
         flashRoutine = null;
+    }
+
+    private void ApplyFlashColors()
+    {
+        block.Clear();
+        block.SetColor(BaseColor, baseColor);
+        block.SetColor(Shade1, shade1);
+        block.SetColor(Shade2, shade2);
+
+        foreach (Renderer rend in renderers)
+            rend.SetPropertyBlock(block);
+    }
+
+    private void ResetColors()
+    {
+        block.Clear();
+
+        foreach (Renderer rend in renderers)
+            rend.SetPropertyBlock(block);
     }
 }
