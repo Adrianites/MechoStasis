@@ -11,8 +11,6 @@ public class ElevatorMovement : MonoBehaviour
     private bool hasMoved = false;
 
     public ElevatorDoor doorController;
-    public AudioSource elevatorAudio;
-    public AudioSource ElevatorSiren;
 
     public void MoveUp()
     {
@@ -27,9 +25,6 @@ public class ElevatorMovement : MonoBehaviour
     {
         isMoving = true;
 
-        elevatorAudio .Play();
-        ElevatorSiren.Play();
-        
         Vector3 targetPosition = transform.position
             + Vector3.up * moveHeight;
 
