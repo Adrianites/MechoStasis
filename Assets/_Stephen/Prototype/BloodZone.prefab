@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6460674133877706379}
   - component: {fileID: 6986476392781192384}
   - component: {fileID: 8732790896450974518}
+  - component: {fileID: 1766051483492126343}
   m_Layer: 0
   m_Name: BloodZone
   m_TagString: Untagged
@@ -28,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -29.92, y: -1.59, z: 8.68934}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3.7428346, y: 1, z: 2.9632485}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -66,3 +67,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee2797f49a0084346a44ac1af055acc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AreaObjective
+  requiredKills: 3
+  currentKills: 0
+--- !u!54 &1766051483492126343
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 206236877908347005}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

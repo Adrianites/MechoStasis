@@ -16,7 +16,7 @@ public class PressurePlate : MonoBehaviour
         activationEffect.SetActive(false);
     }
 
-    private void OnCollisionEnter(Collision other)
+    private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
         {
@@ -24,7 +24,7 @@ public class PressurePlate : MonoBehaviour
         }
     }
 
-    private void OnCollisionExit(Collision other)
+    private void OnTriggerExit(Collider other)
     {
         if (other.gameObject.layer == LayerMask.NameToLayer("Pickup"))
         {
