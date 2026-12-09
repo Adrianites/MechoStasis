@@ -115,10 +115,10 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 33.099999999999994
-    m_ClipIn: 5.766666666666669
+    m_Start: 32.59392078183589
+    m_ClipIn: 4.754508230338463
     m_Asset: {fileID: 5558324205848078978}
-    m_Duration: 2.783333333333333
+    m_Duration: 3.2894125514974366
     m_TimeScale: 1.9999999999999982
     m_ParentTrack: {fileID: -8851270180687380763}
     m_EaseInDuration: 0
@@ -181,7 +181,7 @@ MonoBehaviour:
     m_PostExtrapolationMode: 1
     m_PreExtrapolationMode: 1
     m_PostExtrapolationTime: Infinity
-    m_PreExtrapolationTime: 33.099999999999994
+    m_PreExtrapolationTime: 32.59392078183589
     m_DisplayName: Run
   m_Markers:
     m_Objects: []
@@ -562,10 +562,10 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 24.29999999999998
+    m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: 771883468321023525}
-    m_Duration: 11.583333333333332
+    m_Duration: 35.88333333333331
     m_TimeScale: 1
     m_ParentTrack: {fileID: -5544352581931448769}
     m_EaseInDuration: 0
@@ -1317,7 +1317,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 24.883333333333308
+    m_Start: 25.04999999999998
     m_ClipIn: 0
     m_Asset: {fileID: -2157384350782971648}
     m_Duration: 9.7
@@ -1383,7 +1383,7 @@ MonoBehaviour:
     m_PostExtrapolationMode: 1
     m_PreExtrapolationMode: 1
     m_PostExtrapolationTime: Infinity
-    m_PreExtrapolationTime: 24.883333333333308
+    m_PreExtrapolationTime: 25.04999999999998
     m_DisplayName: Run
   m_Markers:
     m_Objects: []
@@ -1418,8 +1418,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1881.712, y: 596.1296, z: 7876.6523}
-  m_EulerAngles: {x: -0.044, y: 173.908, z: 0.002}
+  m_Position: {x: -2.6213593, y: -21.683252, z: 105.527176}
+  m_EulerAngles: {x: 0.013, y: 173.908, z: -0.015}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 0
@@ -1452,8 +1452,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1873.9369, y: 569.4216, z: 7896.791}
-  m_EulerAngles: {x: 0.003, y: 71.404, z: -0.028}
+  m_Position: {x: -5.1922846, y: -27.05072, z: 108.623825}
+  m_EulerAngles: {x: -0.008, y: 71.404, z: 0.011}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 0
@@ -1601,10 +1601,10 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 19.133333333333322
+    m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: -2972957071125268869}
-    m_Duration: 16.75
+    m_Duration: 35.883333333333326
     m_TimeScale: 1
     m_ParentTrack: {fileID: -2243672248520013775}
     m_EaseInDuration: 0
@@ -1702,7 +1702,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1883.1263, y: 596.3865, z: 7871.783}
+  m_Position: {x: -15438.654, y: -72695.31, z: -282021.56}
   m_EulerAngles: {x: 0.004, y: 156.533, z: 0.019}
   m_UseTrackMatchFields: 0
   m_MatchTargetFields: 0
@@ -2256,6 +2256,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fde0d25a170598d46a0b9dc16b4527a5, type: 3}
   m_Name: ActivationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.ActivationPlayableAsset
+--- !u!114 &-65467732404343292
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fde0d25a170598d46a0b9dc16b4527a5, type: 3}
+  m_Name: ActivationPlayableAsset
+  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.ActivationPlayableAsset
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2288,7 +2300,6 @@ MonoBehaviour:
   - {fileID: 6902057891441534273}
   - {fileID: -9090611312094730225}
   - {fileID: -3975603876545318377}
-  - {fileID: 3952390765692506454}
   - {fileID: 1121667922101671968}
   - {fileID: -5026642439203759402}
   - {fileID: -8851270180687380763}
@@ -2301,6 +2312,7 @@ MonoBehaviour:
   - {fileID: 4608481380198365482}
   - {fileID: -1348316310898678242}
   - {fileID: -3843125967312543466}
+  - {fileID: 4886269267575045622}
   m_FixedDuration: 0
   m_EditorSettings:
     m_Framerate: 60
@@ -2345,7 +2357,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 11.27977212101221
+    m_Start: 14.05
     m_ClipIn: 0
     m_Asset: {fileID: 8853842240471281442}
     m_Duration: 3.72
@@ -2822,25 +2834,7 @@ MonoBehaviour:
     m_BlendOutDuration: -1
     m_MixInCurve:
       serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
+      m_Curve: []
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
@@ -3263,99 +3257,6 @@ MonoBehaviour:
   m_bufferingTime: 0.1
   m_ClipProperties:
     volume: 1
---- !u!114 &3952390765692506454
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 21bf7f712d84d26478ebe6a299f21738, type: 3}
-  m_Name: Activation Track (8)
-  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.ActivationTrack
-  m_Version: 3
-  m_AnimClip: {fileID: 0}
-  m_Locked: 0
-  m_Muted: 0
-  m_CustomPlayableFullTypename: 
-  m_Curves: {fileID: 0}
-  m_Parent: {fileID: 11400000}
-  m_Children: []
-  m_Clips:
-  - m_Version: 1
-    m_Start: 19.133333333333322
-    m_ClipIn: 0
-    m_Asset: {fileID: 5866545381836020228}
-    m_Duration: 16.75
-    m_TimeScale: 1
-    m_ParentTrack: {fileID: 3952390765692506454}
-    m_EaseInDuration: 0
-    m_EaseOutDuration: 0
-    m_BlendInDuration: 0
-    m_BlendOutDuration: 0
-    m_MixInCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_MixOutCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      - serializedVersion: 3
-        time: 1
-        value: 0
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    m_BlendInCurveMode: 0
-    m_BlendOutCurveMode: 0
-    m_ExposedParameterNames: []
-    m_AnimationCurves: {fileID: 0}
-    m_Recordable: 0
-    m_PostExtrapolationMode: 0
-    m_PreExtrapolationMode: 0
-    m_PostExtrapolationTime: 0
-    m_PreExtrapolationTime: 0
-    m_DisplayName: Active
-  m_Markers:
-    m_Objects: []
-  m_PostPlaybackState: 3
 --- !u!114 &4608481380198365482
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -3586,6 +3487,99 @@ MonoBehaviour:
   m_bufferingTime: 0.1
   m_ClipProperties:
     volume: 1
+--- !u!114 &4886269267575045622
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21bf7f712d84d26478ebe6a299f21738, type: 3}
+  m_Name: Activation Track (8)
+  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.ActivationTrack
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 0
+    m_ClipIn: 0
+    m_Asset: {fileID: -65467732404343292}
+    m_Duration: 36.01666666666666
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 4886269267575045622}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: Active
+  m_Markers:
+    m_Objects: []
+  m_PostPlaybackState: 3
 --- !u!114 &5089249498184178227
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -3683,8 +3677,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1867.9702, y: 569.1782, z: 7893.9}
-  m_EulerAngles: {x: 0, y: 72.701, z: 0}
+  m_Position: {x: -4.8091965, y: -27.081001, z: 109.04988}
+  m_EulerAngles: {x: 0.02, y: 72.701, z: -0.003}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 0
@@ -3708,18 +3702,6 @@ MonoBehaviour:
   VirtualCamera:
     exposedName: bad69dfb032b2dd4b9aeec17d0a187cc
     defaultValue: {fileID: 0}
---- !u!114 &5866545381836020228
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fde0d25a170598d46a0b9dc16b4527a5, type: 3}
-  m_Name: ActivationPlayableAsset
-  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.ActivationPlayableAsset
 --- !u!114 &6046770821417858836
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -3915,8 +3897,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1879.4253, y: 595.8431, z: 7879.861}
-  m_EulerAngles: {x: 0.004, y: 163.702, z: 0.028}
+  m_Position: {x: -2.6996593, y: -21.687298, z: 104.32229}
+  m_EulerAngles: {x: 0, y: 163.702, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 0
@@ -3995,7 +3977,7 @@ MonoBehaviour:
     m_PreExtrapolationMode: 0
     m_PostExtrapolationTime: 0
     m_PreExtrapolationTime: 0
-    m_DisplayName: Cam1
+    m_DisplayName: Cam5 (1)
   - m_Version: 1
     m_Start: 19.133333333333322
     m_ClipIn: 0
@@ -4825,7 +4807,7 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1881.0708, y: 595.97064, z: 7875.306}
+  m_Position: {x: -3.6817613, y: -21.682793, z: 105.20155}
   m_EulerAngles: {x: -0.143, y: 143.781, z: -2.473}
   m_UseTrackMatchFields: 0
   m_MatchTargetFields: 63
@@ -4973,8 +4955,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 189a0688a5c0f5146baffa99e46354b7, type: 3}
-  m_Position: {x: 1870.7906, y: 568.9521, z: 7890.471}
-  m_EulerAngles: {x: -0.014, y: 62.721, z: 0.061}
+  m_Position: {x: -4.6312146, y: -26.928968, z: 108.36401}
+  m_EulerAngles: {x: -0.023, y: 62.721, z: 0.038}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 0
