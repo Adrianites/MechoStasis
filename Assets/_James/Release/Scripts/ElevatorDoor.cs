@@ -10,6 +10,8 @@ public class ElevatorDoor : MonoBehaviour
     public float slideDistance = 1.5f;
     public float openSpeed = 2f;
 
+    public AudioSource ElevatorDoorAudio;
+
     private Vector3 leftClosedPosition;
     private Vector3 rightClosedPosition;
 
@@ -32,6 +34,8 @@ public class ElevatorDoor : MonoBehaviour
     IEnumerator SlideDoorsOpen()
     {
         doorsOpening = true;
+
+        ElevatorDoorAudio.Play();
 
         Vector3 leftOpenPosition =
             leftClosedPosition + Vector3.left * slideDistance;

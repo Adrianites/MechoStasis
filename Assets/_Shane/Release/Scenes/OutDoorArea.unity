@@ -89835,6 +89835,10 @@ PrefabInstance:
       propertyPath: requiredKills
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 8768301753813334973, guid: 3d481967adb9e5b479dd3c4997b84c0a, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -99879,6 +99883,10 @@ PrefabInstance:
     - target: {fileID: 8732790896450974518, guid: 3d481967adb9e5b479dd3c4997b84c0a, type: 3}
       propertyPath: requiredKills
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768301753813334973, guid: 3d481967adb9e5b479dd3c4997b84c0a, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
