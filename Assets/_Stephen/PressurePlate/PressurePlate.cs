@@ -3,6 +3,7 @@ using System.Collections;
 
 public class PressurePlate : MonoBehaviour
 {
+    [Header("Pressure Plate Settings")]
     [SerializeField] private Collider rocketCollider;
     [SerializeField] private Animator animator;
     [SerializeField] private GameObject rocketVFXPrefab;
@@ -10,6 +11,9 @@ public class PressurePlate : MonoBehaviour
     public float disablePickupDelay = 1f;
 
     public bool isActivated;
+
+    [Header("Audio")]
+    public AudioSource PressurePlateAudioSource;
 
     private void Start()
     {
@@ -40,6 +44,7 @@ public class PressurePlate : MonoBehaviour
         isActivated = true;
 
         animator.SetBool(AnimStrings.Pressed, true);
+        PressurePlateAudioSource.Play();
         rocketCollider.enabled = true;
         rocketVFXPrefab.SetActive(true);
         activationEffect.SetActive(true);
