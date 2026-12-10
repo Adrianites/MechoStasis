@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -29.92, y: -1.59, z: 8.68934}
-  m_LocalScale: {x: 3.7428346, y: 1, z: 2.9632485}
+  m_LocalScale: {x: 1.6665928, y: 1.4712719, z: 1.0934832}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -68,7 +68,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee2797f49a0084346a44ac1af055acc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AreaObjective
-  requiredKills: 3
+  requiredKills: 10
   currentKills: 0
   bloodZoneAudioSource: {fileID: 8768301753813334973}
 --- !u!54 &1766051483492126343

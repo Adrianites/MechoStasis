@@ -14,6 +14,7 @@ public class PressurePlate : MonoBehaviour
 
     [Header("Audio")]
     public AudioSource PressurePlateAudioSource;
+    public AudioSource RocketSoundAudioSource;
 
     private void Start()
     {
@@ -47,6 +48,7 @@ public class PressurePlate : MonoBehaviour
         PressurePlateAudioSource.Play();
         rocketCollider.enabled = true;
         rocketVFXPrefab.SetActive(true);
+        RocketSoundAudioSource.Play();
         activationEffect.SetActive(true);
 
         Debug.Log("Pressure plate activated!");
