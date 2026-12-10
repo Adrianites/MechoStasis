@@ -135,7 +135,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 236.67271, y: 360.02, z: 1381.0073}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 4851574963508919563}
@@ -300,6 +300,7 @@ MonoBehaviour:
   baseColor: {r: 1, g: 0, b: 0, a: 1}
   shade1: {r: 0.8238993, g: 0.012954309, b: 0.012954309, a: 1}
   shade2: {r: 0.654088, g: 0, b: 0, a: 1}
+  flashDuration: 0.15
 --- !u!136 &2042790566567582255
 CapsuleCollider:
   m_ObjectHideFlags: 0
