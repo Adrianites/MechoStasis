@@ -61,8 +61,18 @@ public class PressurePlate : MonoBehaviour
 
     public IEnumerator DisablePickup(Collider other, float duration)
     {
-        other.gameObject.GetComponent<Rigidbody>().isKinematic = true;
-        other.gameObject.layer  = LayerMask.NameToLayer("Default");
         yield return new WaitForSeconds(duration);
+
+        if (other != null)
+        {
+            Rigidbody rb = other.GetComponent<Rigidbody>();
+
+            if (rb != null)
+            {
+                rb.isKinematic = false;
+            }
+
+            other.gameObject.layer = LayerMask.NameToLayer("Default");
+        }
     }
 }
