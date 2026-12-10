@@ -6,12 +6,11 @@ public class Generator : MonoBehaviour
     public bool activated = false;
     public InputHandler playerInputHandler;
     public Renderer buttonRenderer;
-    public Light generatorLight;
+    public Light[] generatorLights;
     public AudioSource generatorAudioSource;
 
     [Header("BloodZone Requirements")]
     public BloodZone[] requiredBloodZones;
-
 
     private void Start()
     {
@@ -57,15 +56,25 @@ public class Generator : MonoBehaviour
 
     private void UpdateGeneratorVisuals()
     {
+        Color targetColor;
+
         if (AllBloodZonesComplete())
         {
-            buttonRenderer.material.SetColor("_BaseColor", Color.yellow);
-            generatorLight.color = Color.yellow;
+            targetColor = Color.yellow;
         }
         else
         {
-            buttonRenderer.material.SetColor("_BaseColor", Color.red);
-            generatorLight.color = Color.red;
+            targetColor = Color.red;
+        }
+
+        buttonRenderer.material.SetColor("_BaseColor", targetColor);
+
+        foreach (Light light in generatorLights)
+        {
+            if (light != null)
+            {
+                light.color = targetColor;
+            }
         }
     }
 
@@ -112,7 +121,14 @@ public class Generator : MonoBehaviour
         }
 
         buttonRenderer.material.SetColor("_BaseColor", Color.green);
-        generatorLight.color = Color.green;
+
+        foreach (Light light in generatorLights)
+        {
+            if (light != null)
+            {
+                light.color = Color.green;
+            }
+        }
 
         activated = true;
         generatorAudioSource.Play();
