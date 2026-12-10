@@ -18613,7 +18613,7 @@ Transform:
   m_GameObject: {fileID: 5592945727808711184}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.69388676, z: 0, w: 0.7200842}
-  m_LocalPosition: {x: -35.319344, y: -445.809, z: 1.3901291}
+  m_LocalPosition: {x: -35.319214, y: -445.809, z: 1.3901253}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27787,7 +27787,7 @@ Transform:
   m_GameObject: {fileID: 8695225305888238161}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.86126995, y: -2.8120117, z: -5.2501326}
+  m_LocalPosition: {x: -0.86125994, y: -2.8120003, z: -5.249999}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28188,9 +28188,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::hand
   cam: {fileID: 4973065317335066299}
   playerInputHandler: {fileID: 713680245035823030}
-  range: 5
-  holdDistance: 4
-  springForce: 12
+  range: 4
+  holdDistance: 3
+  springForce: 4
   pickupLayerMask:
     serializedVersion: 2
     m_Bits: 8
