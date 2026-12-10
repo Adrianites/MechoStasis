@@ -5,14 +5,14 @@ using UnityEngine.InputSystem;
 public class ElevatorControlPanel : MonoBehaviour
 {
     public ElevatorMovement elevator;
-    public GameObject interactionText;
+    //public GameObject interactionText;
 
     private bool playerNearby = false;
     private bool usedElevator = false;
 
     void Start()
     {
-        interactionText.SetActive(false);
+        //interactionText.SetActive(false);
     }
 
     void Update()
@@ -24,7 +24,7 @@ public class ElevatorControlPanel : MonoBehaviour
                 elevator.MoveUp();
 
                 usedElevator = true;
-                interactionText.SetActive(false);
+                //interactionText.SetActive(false);
             }
         }
     }
@@ -34,7 +34,7 @@ public class ElevatorControlPanel : MonoBehaviour
         if (other.CompareTag("Player") && !usedElevator)
         {
             playerNearby = true;
-            interactionText.SetActive(true);
+            //interactionText.SetActive(true);
         }
     }
 
@@ -43,7 +43,7 @@ public class ElevatorControlPanel : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerNearby = false;
-            interactionText.SetActive(false);
+            //interactionText.SetActive(false);
         }
     }
 }

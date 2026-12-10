@@ -345,11 +345,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 452de9f26941ec3429a6f6f42ccda826, type: 2}
     - target: {fileID: -8679921383154817045, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.4759784
+      value: 10.29
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.71
+      value: -3.124
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       propertyPath: m_LocalPosition.z
@@ -465,6 +465,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       insertIndex: -1
       addedObject: {fileID: 9115700191983503168}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 196b708e07fe6344e80f721a826962be, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5056388993336669260}
     - targetCorrespondingSourceObject: {fileID: 4333702947268403589, guid: 196b708e07fe6344e80f721a826962be, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3905526056839881531}
@@ -607,7 +610,9 @@ MonoBehaviour:
   animator: {fileID: 386165929124586266}
   rocketVFXPrefab: {fileID: 7698082165288299006}
   activationEffect: {fileID: 6686921600523309465}
+  disablePickupDelay: 2
   isActivated: 0
+  PressurePlateAudioSource: {fileID: 5056388993336669260}
 --- !u!95 &386165929124586266
 Animator:
   serializedVersion: 7
@@ -651,6 +656,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.5, y: 1.5, z: 1.5}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!82 &5056388993336669260
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8431799297999641662}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 8068998835371417003, guid: de7e1aff73789ff4b9a97887edd4ed01, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 0d53b908a95452646ade15793b01b965, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &9099545471866128004 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 196b708e07fe6344e80f721a826962be, type: 3}

@@ -11500,6 +11500,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 132868084}
   m_Mesh: {fileID: 6163357941915963767, guid: 0ce4f820a0a35fc4aad4b42999299ab8, type: 3}
+--- !u!1 &133850035 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8834212494260592542, guid: d9158907b8dcb704485fc4c5d6a31bce, type: 3}
+  m_PrefabInstance: {fileID: 616439534}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &135489954
 GameObject:
   m_ObjectHideFlags: 0
@@ -24259,6 +24264,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3212474521615569278, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3477360518735057033, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -24269,11 +24278,15 @@ PrefabInstance:
       objectReference: {fileID: 1510678851}
     - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: enemyCount
-      value: 6
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
+      propertyPath: spawnDelay
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: maxActiveEnemies
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 5902931972600459711, guid: b7316574bf8537d45ab895da2dc0e247, type: 3}
       propertyPath: spawnPoints.Array.size
@@ -38596,31 +38609,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.994507
+      value: 4.7279053
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -20.484192
+      value: 62.786316
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 114.53027
+      value: 113.995605
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.5728226
+      value: -0.80658036
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.0017895885
+      value: 0.4651618
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.8196665
+      value: 0.3154523
       objectReference: {fileID: 0}
     - target: {fileID: 3933122981751663973, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.004243822
+      value: 0.18314631
       objectReference: {fileID: 0}
     - target: {fileID: 4227210759539781693, guid: 61d997a32e6543144946156fe78f2f64, type: 3}
       propertyPath: m_Name
@@ -91500,15 +91513,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ae917666ea25fe54da81edde0d08455f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 42.906
+      value: 43.321
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ae917666ea25fe54da81edde0d08455f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -23.277
+      value: -23.385
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ae917666ea25fe54da81edde0d08455f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -17.05
+      value: -16.937
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ae917666ea25fe54da81edde0d08455f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -141587,6 +141600,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 86.85
       objectReference: {fileID: 0}
+    - target: {fileID: 630788373799110264, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
+      propertyPath: projectilePool
+      value: 
+      objectReference: {fileID: 133850035}
     - target: {fileID: 2352554251183805733, guid: f68d62e7a0f11254482c61e71a3261dd, type: 3}
       propertyPath: m_Name
       value: MechPlayer
@@ -161129,12 +161146,12 @@ SceneRoots:
   - {fileID: 2099880831}
   - {fileID: 1950496384}
   - {fileID: 702996405}
+  - {fileID: 246865369}
+  - {fileID: 336230864}
   - {fileID: 446582214}
   - {fileID: 1293447737}
   - {fileID: 2034124963}
   - {fileID: 412911508}
   - {fileID: 570488538}
-  - {fileID: 336230864}
   - {fileID: 616439534}
-  - {fileID: 246865369}
   - {fileID: 799628924}
