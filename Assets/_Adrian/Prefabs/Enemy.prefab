@@ -253,7 +253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9eb6c9780fe83434fa3b79c75abc6064, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RangeDetector
-  detectionRadius: 25
+  detectionRadius: 100
   playerMask:
     serializedVersion: 2
     m_Bits: 64
@@ -337,7 +337,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayAudio
   audioSource: {fileID: 7166490999430764294}
-  attackAudioClip: {fileID: 0}
+  attackAudioClip: {fileID: 8300000, guid: 3ee4c1512168ebf40b2b1779529ad660, type: 3}
   deathAudioClip: {fileID: 0}
   attack2AudioClip: {fileID: 0}
 --- !u!82 &7166490999430764294
